@@ -1,0 +1,7 @@
+Flask
+waitress
+Markdown
+bleach
+PyMuPDF
+python-docx
+Pillow
